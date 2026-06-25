@@ -1,0 +1,1 @@
+REVOKE EXECUTE ON FUNCTION public.award_xp(uuid, integer) FROM anon, PUBLIC;
